@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login-Rent A Car</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <header>
+        <nav class="nav1">
+            <h2 class="logo">Rent A Car</h2>
+            <a href="">Home </a> 
+            <a href="">About Us</a>
+            <a href="">Lists of Cars</a>
+            <a href="">Login </a> 
+            <a href="">Register</a>
+            <a href="">Contact us</a>
+         </nav>
+    </header>
+    <main class="orientim">
+        <section class="form">
+            <h1>Welcome!</h1>
+            <p>Login to your account:</p>
+            <form action="" method="post">
+             <div class="grupi-1">   
+                <label for="email">Email:</label>
+                <input type="email" placeholder="Enter your email" id="email" name="email" required>
+            </div>
+            
+            <div class="grupi-1">
+                <label for="password">Password:</label>
+                <div class="password-box">
+                 <input type="password" placeholder="Enter your password" id="password" name="password" required>
+                 <button type="button" id="showPassword">Show</button>
+                </div>
+            </div>
+         
+            <div class="grupi-2">
+                <input type="checkbox" id="Remember" name="Remember">
+                  <label for="Remember">Remember me</label>
+            </div>
+            
+         <button class="button" type="submit" >Login</button>
+         </form>
+         <p>Don't have an account? <a href="">Register</a></p>
+        </section>
+    </main>
+     <script src="login.js"></script>
+</body>
+</html>

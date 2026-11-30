@@ -1,0 +1,145 @@
+.nav1{
+    background-color: rgb(0, 0, 0);
+   padding: 20px 40px;
+    display:flex ;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+   flex-wrap: wrap; 
+}
+nav a{
+     text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+ 
+
+}
+.logo{
+    color:#EAB308;
+    margin: 0;
+    margin-right: auto;
+}
+
+
+body {
+font-family: Arial ;
+display: flex;
+flex-direction: column;
+margin: 0;
+min-height: 100vh;
+background-image: url(images/bmw8.webp);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+ 
+.orientim{
+
+    background-color: rgb(125, 114, 114,0.75);
+    width:  350px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    margin: auto;
+
+    
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.button{
+    width: 90px;
+    padding: 7px;
+    font-size: medium;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+section a{
+    text-decoration: none;
+    color: #EAB308;
+    font-size: 16px;
+    font-weight: bold;
+}
+.grupi-1{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+   
+
+}
+.grupi-1 input{
+    width: 260px;
+    padding: 8px;
+    height: 35px;
+    border-radius: 5px;
+    font-size: 14px;
+    border: 1px solid silver;
+    box-sizing: border-box;
+   
+}
+
+.password-box{
+    position: relative;
+}
+#showPassword{
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    width: auto;
+
+}
+#password{
+padding-right: 60px;
+box-sizing: border-box;
+
+}
+#password::-ms-reveal {
+    display: none;
+}
+.button:hover{
+    background-color: #EAB308;
+    box-shadow: inset 0 0 5px grey;
+}
+@media (max-width:600px){
+    .nav1{
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+    .logo{
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+    .orientim{
+        width: 90%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    form{
+        width: 100%;
+    }
+    .grupi-1{width: 100%;}
+    .grupi-1 input {
+        width: 100%;
+    }
+    .password-box{
+        width: 100%;
+    }
+}
