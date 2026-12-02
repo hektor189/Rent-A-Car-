@@ -1,5 +1,6 @@
 const password = document.getElementById("password");
 const showPassword = document.getElementById("showPassword");
+const form = document.getElementById("loginForm");
 
 showPassword.addEventListener("click" , function(){
    if(password.type === "password"){
@@ -9,11 +10,16 @@ showPassword.addEventListener("click" , function(){
     } else{
            password.type= "password";
     showPassword.textContent = "Show";
-
     }
     
 });
 
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
 
-
-   
+    if (!password) {
+        errorMessage.textContent = "Password not provided!";
+        return;
+    }
+    alert("Login Successful!");
+});
