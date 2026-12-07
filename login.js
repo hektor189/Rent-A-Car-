@@ -21,5 +21,6 @@ form.addEventListener("submit", function(event) {
         errorMessage.textContent = "Password not provided!";
         return;
     }
-    alert("Login Successful!");
+    window.location.href ="index.html"
+  
 });

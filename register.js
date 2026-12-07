@@ -38,6 +38,5 @@ form.addEventListener("submit", function(event) {
     }
 
     errorMessage.textContent = "";
-
-    alert("Form validated successfully!");
+     window.location.href ="index.html"
 });
