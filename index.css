@@ -18,6 +18,9 @@ nav a{
  
 
 }
+.nav1 .active-link{
+    color: #EAB308;
+}
 .logo{
     color:#EAB308;
     margin: 0;

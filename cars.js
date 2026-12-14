@@ -3,7 +3,6 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 const carCards = document.querySelectorAll(".car-card");
 const rentButtons = document.querySelectorAll(".rent-btn");
 
-// Filter cars by category
 
 filterButtons.forEach(function(button) {
 
@@ -36,7 +35,6 @@ filterButtons.forEach(function(button) {
 });
 
 
-// Rental request
 
 rentButtons.forEach(function(button) {
 

@@ -1,11 +1,8 @@
 
-/* Active navigation link */
 
 .nav1 .active-link {
     color: #EAB308;
 }
-
-/* Page banner */
 
 .cars-banner {
     background-color: #151515;
@@ -32,7 +29,7 @@
     margin-top: 25px;
 }
 
-/* Fleet section */
+
 
 .fleet {
     background-color: white;
@@ -53,7 +50,6 @@
     margin: 15px auto;
 }
 
-/* Category filters */
 
 .filters {
     display: flex;
@@ -81,7 +77,7 @@
     border-color: #EAB308;
 }
 
-/* Car list */
+
 
 .car-list {
     display: flex;
@@ -92,7 +88,6 @@
     margin: 0 auto;
 }
 
-/* Individual car cards */
 
 .car-card {
     background-color: white;
@@ -155,7 +150,6 @@
     font-size: 13px;
 }
 
-/* Price and rental button */
 
 .car-bottom {
     display: flex;
@@ -197,7 +191,7 @@
     color: white;
 }
 
-/* Bottom section */
+
 
 .rental-help {
     background-color: #151515;
@@ -230,13 +224,12 @@
     color: white;
 }
 
-/* Hide cars when filtering */
 
 .car-card.hidden {
     display: none;
 }
 
-/* Tablet */
+
 
 @media (max-width: 1024px) {
     .fleet {
@@ -251,9 +244,6 @@
         height: 200px;
     }
 }
-
-/* Mobile */
-
 @media (max-width: 600px) {
     .cars-banner {
         padding: 35px 15px;
