@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Cars - Rent A Car</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="cars.css">
+</head>
+<body>
+    <header>
+        <nav class="nav1">
+            <h2 class="logo">Rent A Car</h2>
+            <a href="index.html">Home</a>
+            <a href="index.html#about-us">About Us</a>
+            <a href="cars.html" class="active-link">Lists of Cars</a>
+            <a href="#contact">Contact us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cars-banner">
+            <h1>Find Your Perfect Car</h1>
+            <p>Comfort, performance and freedom for every journey.</p>
+            <hr>
+        </section>
+
+        <section class="fleet">
+            <h2>Explore Our Fleet</h2>
+            <p class="fleet-description">
+                From everyday drives to unforgettable adventures,
+                find the car that suits your journey.
+            </p>
+
+            <div class="filters">
+                <button class="filter-btn active" data-category="all">
+                    All Cars
+                </button>
+                <button class="filter-btn" data-category="economy">
+                    Economy
+                </button>
+                <button class="filter-btn" data-category="premium">
+                    Premium
+                </button>
+                <button class="filter-btn" data-category="suv">
+                    SUV
+                </button>
+            </div>
+
+            <div class="car-list">
+
+                <!-- Car 1 -->
+                <article class="car-card" data-category="premium">
+                    <img src="images/bmw 5she.webp" alt="BMW 5 Series">
+
+                    <div class="car-info">
+                        <span class="category">Premium</span>
+                        <h3>BMW 5 Series</h3>
+                        <p>Experience elegance, comfort and performance.</p>
+
+                        <div class="car-details">
+                            <span>Automatic</span>
+                            <span>5 Seats</span>
+                            <span>Diesel</span>
+                        </div>
+
+                        <div class="car-bottom">
+                            <p class="price">€65 <span>/ day</span></p>
+                            <button class="rent-btn">Rent Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Car 2 -->
+                <article class="car-card" data-category="premium">
+                    <img src="images/audi a6.jpg" alt="Audi A6">
+
+                    <div class="car-info">
+                        <span class="category">Premium</span>
+                        <h3>Audi A6</h3>
+                        <p>A perfect combination of technology and style.</p>
+
+                        <div class="car-details">
+                            <span>Automatic</span>
+                            <span>5 Seats</span>
+                            <span>Diesel</span>
+                        </div>
+
+                        <div class="car-bottom">
+                            <p class="price">€60 <span>/ day</span></p>
+                            <button class="rent-btn">Rent Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Car 3 -->
+                <article class="car-card" data-category="premium">
+                    <img src="images/mercedes e class.jpg" alt="Mercedes E-Class">
+
+                    <div class="car-info">
+                        <span class="category">Premium</span>
+                        <h3>Mercedes E-Class</h3>
+                        <p>Luxury and comfort for every destination.</p>
+
+                        <div class="car-details">
+                            <span>Automatic</span>
+                            <span>5 Seats</span>
+                            <span>Diesel</span>
+                        </div>
+
+                        <div class="car-bottom">
+                            <p class="price">€70 <span>/ day</span></p>
+                            <button class="rent-btn">Rent Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Car 4 -->
+                <article class="car-card" data-category="economy">
+                    <img src="images/golf 8.webp" alt="Volkswagen Golf">
+
+                    <div class="car-info">
+                        <span class="category">Economy</span>
+                        <h3>Volkswagen Golf</h3>
+                        <p>Practical, reliable and perfect for everyday travel.</p>
+
+                        <div class="car-details">
+                            <span>Manual</span>
+                            <span>5 Seats</span>
+                            <span>Petrol</span>
+                        </div>
+
+                        <div class="car-bottom">
+                            <p class="price">€30 <span>/ day</span></p>
+                            <button class="rent-btn">Rent Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Car 5 -->
+                <article class="car-card" data-category="suv">
+                    <img src="images/bmw 5she.webp" alt="BMW X5">
+
+                    <div class="car-info">
+                        <span class="category">SUV</span>
+                        <h3>BMW X5</h3>
+                        <p>Power, space and comfort for your next adventure.</p>
+
+                        <div class="car-details">
+                            <span>Automatic</span>
+                            <span>5 Seats</span>
+                            <span>Diesel</span>
+                        </div>
+
+                        <div class="car-bottom">
+                            <p class="price">€90 <span>/ day</span></p>
+                            <button class="rent-btn">Rent Now</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Car 6 -->
+                <article class="car-card" data-category="economy">
+                    <img src="images/polo.jpg" alt="Volkswagen Polo">
+
+                    <div class="car-info">
+                        <span class="category">Economy</span>
+                        <h3>Volkswagen Polo</h3>
+                        <p>Compact and economical for your city journeys.</p>
+
+                        <div class="car-details">
+                            <span>Manual</span>
+                            <span>5 Seats</span>
+                            <span>Petrol</span>
+                        </div>
+
+                        <div class="car-bottom">
+                            <p class="price">€25 <span>/ day</span></p>
+                            <button class="rent-btn">Rent Now</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="rental-help">
+            <h2>Ready for Your Next Journey?</h2>
+            <p>Need help choosing the right car? Our team is here to help.</p>
+            <a href="#contact">Contact Us</a>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer">
+            <div class="footer-column">
+                <h2>Rent A Car</h2>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home Page</a>
+                <a href="cars.html">Lists Of Cars</a>
+                <a href="index.html#about-us">About Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p>Prishtina, Kosove</p>
+                <p>Email: Rentacarprishtina@gmail.com</p>
+                <p>Phone: 045-899-699</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./cars.js"></script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+
+/* Active navigation link */
+
+.nav1 .active-link {
+    color: #EAB308;
+}
+
+/* Page banner */
+
+.cars-banner {
+    background-color: #151515;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cars-banner h1 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.cars-banner p {
+    font-size: 18px;
+    color: silver;
+}
+
+.cars-banner hr {
+    background-color: #EAB308;
+    width: 150px;
+    height: 3px;
+    border: none;
+    margin-top: 25px;
+}
+
+/* Fleet section */
+
+.fleet {
+    background-color: white;
+    text-align: center;
+    padding: 50px 60px;
+}
+
+.fleet h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.fleet-description {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 15px auto;
+}
+
+/* Category filters */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0 40px;
+}
+
+.filter-btn {
+    background-color: white;
+    border: 1px solid #ddd;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: #EAB308;
+    border-color: #EAB308;
+}
+
+/* Car list */
+
+.car-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Individual car cards */
+
+.car-card {
+    background-color: white;
+    width: calc((100% - 70px) / 3);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px gray;
+    overflow: hidden;
+    box-sizing: border-box;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+}
+
+.car-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.car-info {
+    padding: 25px;
+}
+
+.category {
+    color: #9A7400;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.car-info h3 {
+    font-size: 23px;
+    margin: 12px 0;
+    color: black;
+}
+
+.car-info p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Car specifications */
+
+.car-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.car-details span {
+    background-color: #f2f2f2;
+    color: #555;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* Price and rental button */
+
+.car-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+}
+
+.car-bottom .price {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    margin: 0;
+}
+
+.price span {
+    font-size: 14px;
+    font-weight: normal;
+    color: #777;
+}
+
+.rent-btn {
+    background-color: #EAB308;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rent-btn:hover {
+    background-color: black;
+    color: white;
+}
+
+/* Bottom section */
+
+.rental-help {
+    background-color: #151515;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.rental-help h2 {
+    font-size: 30px;
+}
+
+.rental-help p {
+    font-size: 18px;
+    color: silver;
+    margin-bottom: 30px;
+}
+
+.rental-help a {
+    display: inline-block;
+    background-color: #EAB308;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+.rental-help a:hover {
+    color: white;
+}
+
+/* Hide cars when filtering */
+
+.car-card.hidden {
+    display: none;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .fleet {
+        padding: 30px;
+    }
+
+    .car-card {
+        width: calc((100% - 35px) / 2);
+    }
+
+    .car-card img {
+        height: 200px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .cars-banner {
+        padding: 35px 15px;
+    }
+
+    .cars-banner h1 {
+        font-size: 26px;
+    }
+
+    .cars-banner p {
+        font-size: 15px;
+    }
+
+    .fleet {
+        padding: 30px 20px;
+    }
+
+    .fleet h2 {
+        font-size: 24px;
+    }
+
+    .fleet-description {
+        font-size: 16px;
+    }
+
+    .filters {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .car-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .car-card {
+        width: 100%;
+    }
+
+    .car-card img {
+        height: 220px;
+    }
+
+    .car-info {
+        padding: 20px;
+    }
+
+    .rental-help h2 {
+        font-size: 24px;
+    }
+
+    .rental-help p {
+        font-size: 16px;
+    }
+}
